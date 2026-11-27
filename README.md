@@ -9,3 +9,7 @@
 <a href="https://github.com/Machtre/cub3D">
   <img src="https://raw.githubusercontent.com/Machtre/cub3D/main/assets/banner.svg" alt="cub3D — moteur de raycasting en C" width="100%"/>
 </a>
+
+<a href="https://github.com/Machtre/Push_Swap">
+  <img src="https://raw.githubusercontent.com/Machtre/Push_Swap/main/assets/banner.svg" alt="push_swap — algorithme Turk en C" width="100%"/>
+</a>
